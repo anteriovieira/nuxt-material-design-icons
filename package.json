@@ -18,7 +18,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git@github.com:anteriovieira/nuxt-material-design-icons.git"
+    "url": "git+https://github.com/anteriovieira/nuxt-material-design-icons.git"
   },
   "dependencies": {
     "material-design-icons": "^3.0.1"
